@@ -2,7 +2,7 @@
 const instruments = [
   {name:"กีตาร์", family:"string", origin:"สเปน", img:"guitar", desc:"เครื่องสายดีดที่นิยมไปทั่วโลก ตั้งแต่โฟล์กถึงร็อก",
    synth:{type:"triangle", notes:[196,247,294,392], step:.22, len:1.2}},
-  {name:"ซอด้วง", family:"string", origin:"ไทย", img:"sor", desc:"เครื่องสายสีของวงเครื่องสายไทย เสียงแหลมใส",
+  {name:"ซอด้วง", family:"string", origin:"ไทย", img:"sor1", desc:"เครื่องสายสีของวงเครื่องสายไทย เสียงแหลมใส",
    synth:{type:"sawtooth", notes:[587,659,784,659,587], step:.3, len:.5, vol:.18}},
   {name:"พิณ", family:"string", origin:"ไทย (อีสาน)", img:"phin", desc:"เครื่องสายดีดสามสายของภาคอีสาน ใช้ประกอบหมอลำ",
    synth:{type:"triangle", notes:[330,392,330,440,392], step:.18, len:.6}},
