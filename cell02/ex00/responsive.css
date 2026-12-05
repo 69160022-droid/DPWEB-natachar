@@ -18,3 +18,10 @@ td {
   overflow: hidden;
   word-break: break-word;
 }
+
+#first {
+  background-color: lightblue;
+}
+#second {
+  background-color: lightgreen;
+}
